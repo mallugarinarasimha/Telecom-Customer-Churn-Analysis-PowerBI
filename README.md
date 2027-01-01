@@ -1,2 +1,5 @@
-# Telecom-Customer-Churn-Analysis-PowerBI
-Telecom Customer Churn Analysis using Power BI. An interactive dashboard to analyze customer churn, services, contracts, and billing details. Helps understand customer behavior and identify reasons for customer churn.
+# Telecom Customer Churn Analysis (Interactive Dashboard Creation using Power BI)
+## Project Objective
+The telecom company wants to analyze customer data to understand customer churn, identify why customers are leaving, and improve customer retention.
+## Dataset Used
+Telecom Customer Churn Dataset
