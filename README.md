@@ -52,7 +52,18 @@ In which segments is churn most concentrated based on multiple factors?
 - Created charts and visualizations to analyze customer churn, services, contracts, and billing.
 - Combined all visualizations into an interactive dashboard and applied slicers for dynamic analysis.
 
+## Project Insights
 
+- Around 27% of total customers have left the telecom company.
+- Month-to-month contract customers have the highest customer churn.
+- Fiber optic internet customers have a higher churn rate than other internet service users.
+- Customers using electronic check payment show higher churn.
+- Customers with one-year and two-year contracts are more likely to stay.
+- Customer tenure is an important factor in understanding customer churn.
+
+## Final Conclusion
+
+The analysis shows that the telecom company needs to focus on reducing customer churn. Providing better services, attractive offers, and long-term contract benefits can help improve customer satisfaction, retain existing customers, and increase business growth.
 
 
 
