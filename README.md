@@ -46,6 +46,13 @@ In which segments is churn most concentrated based on multiple factors?
 - Dashboard interaction <a href="https://github.com/mallugarinarasimha/Telecom-Customer-Churn-Analysis-PowerBI/blob/main/TELCO_CUSTOMER_CHURN%20project.pdf"></a>
 
 
+- ## Process
+- Cleaned and checked the telecom customer dataset for missing values and duplicate records.
+- Prepared and organized data using Power BI.
+- Created charts and visualizations to analyze customer churn, services, contracts, and billing.
+- Combined all visualizations into an interactive dashboard and applied slicers for dynamic analysis.
+
+
 
 
 
