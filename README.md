@@ -43,7 +43,7 @@ How is the AI-generated churn risk score distributed across customers?
 In which segments is churn most concentrated based on multiple factors?
 
 
-- Dashboard interaction <a href="https://github.com/mallugarinarasimha/Telecom-Customer-Churn-Analysis-PowerBI/blob/main/TELCO_CUSTOMER_CHURN%20project.pdf"></a>
+- Dashboard interaction <a href="https://github.com/mallugarinarasimha/Telecom-Customer-Churn-Analysis-PowerBI/blob/main/TELCO_CUSTOMER_CHURN%20project.pdf">DASHBOARD PHOTO</a>
 
 
 - ## Process
